@@ -1,0 +1,31 @@
+# Raw Kaggle data and local working files
+data/raw/*
+!data/raw/.gitkeep
+data/*.zip
+work/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Node/local tool links
+node_modules/
+
+# Codex desktop metadata
+.agents/
+.codex/
+
+# Generated intermediate files
+outputs/dashboard_data.json
+outputs/run_olist_project.py
+outputs/build_olist_dashboard.mjs
+*.inspect.ndjson
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,6 @@
+metric,value
+customers,94990.0
+repeat_customers,2888.0
+repeat_customer_rate,0.030403200336877566
+orders_from_repeat_customers,6105.0
+revenue_from_repeat_customers,890534.12
